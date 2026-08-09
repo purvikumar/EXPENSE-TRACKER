@@ -1,0 +1,90 @@
+body{
+  display:grid;
+  place-items: center;
+}
+
+.header{
+    text-align:center;
+    height:auto;
+    background-color: aliceblue;
+    width:40rem;
+    
+}
+
+.tex{
+  height:1.5rem;
+  font-size:1rem;
+}
+
+.btn{
+  height:2rem;
+}
+
+.total{
+  text-align: left;
+  margin-left: 7rem;
+  font-size: 1.5rem;
+}
+
+.list{
+  display:flex;
+  justify-content: space-between;
+  }
+
+.item{
+  display:list-item;
+  list-style-type: disc;
+  text-align: left;
+  font-size: 1.4rem;
+  flex-grow: 1;
+}
+
+.amount{
+  font-size: 1.3rem;
+  margin-left:20rem;
+  min-width: 80px;
+}
+
+.drop{
+  display:flex;
+  justify-content: space-between;
+  }
+
+.down{
+  margin-left: 4rem;
+  outline:none;
+  font-size: large;
+}
+
+.balance{
+  margin-right: 4rem;
+  font-size: 1.5rem;
+}
+
+.ei{
+  display:flex;
+  justify-content: space-between;
+  margin-top: 0;
+}
+
+.income{
+  margin-right: 8rem;
+  font-size: 1.5rem;
+}
+
+.pi{
+  display:flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+.price{
+  margin-right: 1rem;
+  font-size: 1.5rem;
+  text-decoration: underline;
+}
+.it{
+  text-align: left;
+  margin-left: 2rem;
+  font-size: 1.5rem;
+  text-decoration: underline;
+}
